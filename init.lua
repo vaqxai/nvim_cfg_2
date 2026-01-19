@@ -35,3 +35,7 @@ require "autocmds"
 vim.schedule(function()
   require "mappings"
 end)
+
+require('telescope').load_extension 'remote-sshfs'
+
+vim.o.clipboard = "unnamedplus"
